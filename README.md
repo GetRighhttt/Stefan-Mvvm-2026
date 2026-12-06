@@ -1,5 +1,7 @@
 # MVVM_2026
 
+![Two Android screen layouts link to a shared state in an MVVM illustration](docs/readme-header.jpg)
+
 MVVM_2026 is my reference for structuring an Android feature with MVVM. It demonstrates separate presentation, domain, and data models, mapping between layers, domain repository contracts, coroutine cancellation, UI state, and temporary effects.
 
 The login feature has XML with View Binding and Jetpack Compose renderers. The **Use Compose** switch changes the renderer. Both use the same activity-scoped `MainViewModel`, so switching keeps form state, validation, repository work, and loaded account data. Each renderer has a different color palette.
