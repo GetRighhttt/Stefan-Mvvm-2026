@@ -1,8 +1,6 @@
 package com.example.mvvm2026.presentation.login.compose
 
 import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -204,7 +202,7 @@ fun LoginScreen(
                 }
                 AnimatedVisibility(
                     visible = accountInfo !is AccountUiState.Loaded || accountInfo.isNoticeVisible,
-                    exit = shrinkVertically() + fadeOut()
+                    exit = accountNoticeExit()
                 ) {
                     Column(Modifier.padding(top = 16.dp)) {
                         AccountInfoCard(accountInfo, onDismissAccounts)
